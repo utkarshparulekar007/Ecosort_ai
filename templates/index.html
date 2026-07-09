@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoSort AI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            🌱 EcoSort AI
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#">Features</a></li>
+
+            <li><a href="#">How it Works</a></li>
+
+            <li><a href="#">About</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="badge">
+            AI Powered Waste Management
+        </span>
+
+        <h1>
+            Smart Disposal
+            <span>Recommendation System</span>
+        </h1>
+
+        <p>
+            Upload a waste image and let AI identify the object,
+            classify it, and recommend the correct disposal method
+            along with environmental awareness tips.
+        </p>
+
+    </div>
+
+    <div class="upload-card">
+
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+
+            <label class="drop-area" for="image">
+
+                <img id="preview"
+                    src="https://cdn-icons-png.flaticon.com/512/3767/3767084.png">
+
+                <h3>Drag & Drop Waste Image</h3>
+
+                <p>or click to browse</p>
+
+                <input
+                    type="file"
+                    id="image"
+                    name="image"
+                    accept="image/*"
+                    required>
+
+            </label>
+
+            <button class="upload-btn">
+
+                <i class="bi bi-stars"></i>
+
+                Analyze using AI
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+    <div class="about-content">
+
+        <div class="about-left">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/2913/2913465.png" alt="AI Recycling">
+
+        </div>
+
+        <div class="about-right">
+
+            <span class="section-tag">
+                About EcoSort AI
+            </span>
+
+            <h2>
+                Intelligent Waste Detection for a Sustainable Future
+            </h2>
+
+            <p>
+                EcoSort AI is an Artificial Intelligence powered Smart Disposal Recommendation System
+                that helps users identify waste items from images and recommends the correct disposal
+                method using Generative AI.
+
+                The system also explains the environmental impact of improper waste disposal and
+                encourages sustainable recycling practices.
+
+            </p>
+
+            <div class="about-features">
+
+                <div class="feature">
+
+                    ♻ AI Waste Detection
+
+                </div>
+
+                <div class="feature">
+
+                    🌍 Environmental Awareness
+
+                </div>
+
+                <div class="feature">
+
+                    🤖 Smart Disposal Guidance
+
+                </div>
+
+                <div class="feature">
+
+                    📈 Sustainable Waste Management
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TECHNOLOGY STACK ================= -->
+
+<section class="tech-section">
+
+    <div class="section-title">
+
+        <span class="section-tag">Technology Stack</span>
+
+        <h2>Technologies Powering EcoSort AI</h2>
+
+        <p>
+            EcoSort AI combines Artificial Intelligence, Computer Vision,
+            and modern web technologies to deliver smart waste disposal recommendations.
+        </p>
+
+    </div>
+
+    <div class="tech-grid">
+
+        <div class="tech-card">
+
+            <i class="bi bi-google"></i>
+
+            <h3>Google Gemini Vision</h3>
+
+            <p>
+                AI-powered image understanding and intelligent disposal recommendations.
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="bi bi-cpu"></i>
+
+            <h3>Python + Flask</h3>
+
+            <p>
+                Backend framework for handling image uploads and AI processing.
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="bi bi-window"></i>
+
+            <h3>HTML • CSS • JavaScript</h3>
+
+            <p>
+                Responsive and modern user interface for a seamless user experience.
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="bi bi-globe2"></i>
+
+            <h3>UN SDGs</h3>
+
+            <p>
+                Supports SDG 11 and SDG 12 by promoting sustainable waste management.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features">
+
+        <h2>Why Choose EcoSort AI?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="bi bi-camera"></i>
+
+                <h3>AI Detection</h3>
+
+                <p>
+
+                    Detect waste using Computer Vision.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="bi bi-recycle"></i>
+
+                <h3>Smart Recommendation</h3>
+
+                <p>
+
+                    Get proper disposal guidance instantly.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="bi bi-globe"></i>
+
+                <h3>Environmental Impact</h3>
+
+                <p>
+
+                    Learn how your actions affect the environment.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="bi bi-bar-chart"></i>
+
+                <h3>Analytics</h3>
+
+                <p>
+
+                    Track waste history and statistics.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+
+<section class="workflow">
+
+    <div class="section-title">
+
+        <span class="section-tag">AI Workflow</span>
+
+        <h2>How EcoSort AI Works</h2>
+
+        <p>
+            From image upload to intelligent disposal guidance in just a few seconds.
+        </p>
+
+    </div>
+
+    <div class="workflow-container">
+
+        <div class="workflow-card">
+
+            <div class="workflow-icon">📷</div>
+
+            <h3>Upload Waste Image</h3>
+
+            <p>
+                Upload or drag-and-drop an image of the waste item.
+            </p>
+
+        </div>
+
+        <div class="workflow-arrow">
+            ➜
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-icon">🧠</div>
+
+            <h3>Gemini Vision Analysis</h3>
+
+            <p>
+                AI identifies the waste object and understands its material.
+            </p>
+
+        </div>
+
+        <div class="workflow-arrow">
+            ➜
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-icon">♻️</div>
+
+            <h3>Waste Classification</h3>
+
+            <p>
+                The object is categorized into the correct waste type.
+            </p>
+
+        </div>
+
+        <div class="workflow-arrow">
+            ➜
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-icon">🌍</div>
+
+            <h3>Smart Recommendation</h3>
+
+            <p>
+                AI provides disposal guidance, environmental impact, and eco tips.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <h2>
+
+            Ready to make waste disposal smarter?
+
+        </h2>
+
+        <button>
+
+            Start Scanning
+
+        </button>
+
+    </section>
+
+<!-- ================= LOADER ================= -->
+
+<div id="loader" class="loader-container">
+
+    <div class="loader-card">
+
+        <div class="spinner"></div>
+
+        <h2>🤖 EcoSort AI</h2>
+
+        <h3>Analyzing Waste...</h3>
+
+        <p id="loadingText">
+
+            Uploading Image...
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-left">
+
+            <h2>🌱 EcoSort AI</h2>
+
+            <p>
+                AI-Powered Smart Disposal Recommendation System
+                designed to promote sustainable waste management using
+                Artificial Intelligence.
+            </p>
+
+        </div>
+
+        <div class="footer-center">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#">About</a></li>
+
+                <li><a href="#">Technology</a></li>
+
+                <li><a href="#">Upload</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-right">
+
+            <h3>Project Information</h3>
+
+            <p><strong>Developer:</strong> Utkarsh Parulekar</p>
+
+            <p><strong>Project:</strong> Lenovo AI Internship</p>
+
+            <p><strong>Focus:</strong> SDG 11 & SDG 12</p>
+
+            <p><strong>Powered By:</strong> Google Gemini Vision & Flask</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 EcoSort AI | AI-Powered Smart Disposal Recommendation System |
+            Supporting Sustainable Development Goals 11 & 12
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>

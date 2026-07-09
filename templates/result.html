@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoSort AI Report</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="report-container">
+
+    <div class="report-card">
+
+        <h1>🤖 AI Waste Analysis Report</h1>
+
+        <img src="{{ image_path }}" class="report-image">
+
+        <div class="object-box">
+
+            <h2>{{ object_name }}</h2>
+
+            <span class="confidence-badge">
+
+                {{ confidence }}% Confidence
+
+            </span>
+
+        </div>
+
+        <div class="report-grid">
+
+            <div class="report-item">
+
+                <h3>♻ Category</h3>
+
+                <p>{{ category }}</p>
+
+            </div>
+
+            <div class="report-item">
+
+                <h3>🗑 Disposal Method</h3>
+
+                <p>{{ disposal }}</p>
+
+            </div>
+
+            <div class="report-item">
+
+                <h3>🌍 Environmental Impact</h3>
+
+                <p>{{ impact }}</p>
+
+            </div>
+
+            <div class="report-item">
+
+                <h3>💡 Eco Tip</h3>
+
+                <p>{{ tip }}</p>
+
+            </div>
+
+            <div class="report-item sdg-card">
+
+    <h3>🌍 SDG Contribution</h3>
+
+    <div class="sdg-grid">
+
+        <div class="sdg-box">
+
+            <h4>SDG 11</h4>
+
+            <p>Sustainable Cities and Communities</p>
+
+        </div>
+
+        <div class="sdg-box">
+
+            <h4>SDG 12</h4>
+
+            <p>Responsible Consumption and Production</p>
+
+        </div>
+
+    </div>
+
+    <p class="sdg-description">
+
+        This AI recommendation encourages responsible waste disposal,
+        reduces pollution, promotes recycling, and supports sustainable
+        waste management practices.
+
+    </p>
+
+</div>
+
+        </div>
+
+        <a href="/" class="analyze-btn">
+
+            Analyze Another Image
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

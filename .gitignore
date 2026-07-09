@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Uploaded Images
+uploads/*
+
+# YOLO Model
+*.pt
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
