@@ -196,18 +196,6 @@ EcoSort AI supports:
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots here after uploading them.
-
-Example:
-
-- Home Page
-- AI Analysis
-- Result Page
-
----
-
 ## 👨‍💻 Developer
 
 **Utkarsh Parulekar**
